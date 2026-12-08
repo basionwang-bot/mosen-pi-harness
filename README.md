@@ -19,6 +19,7 @@ Automated generational archive and Git mirror of [`earendil-works/pi`](https://g
 <!-- VERSIONS_START -->
 | Generation | Commit | Commit Date | Archived Assets | Release |
 | :--- | :--- | :--- | :--- | :--- |
+| `v1.8.0` | [`867444aa64`](https://github.com/earendil-works/pi/commit/867444aa64f64a5dd69efe74a620530fa5fd37ea) | 2026-12-03 | source.tar.gz + 4 npm .tgz | [`release-v1.8.0`](https://github.com/basionwang-bot/mosen-pi-harness/releases/tag/release-v1.8.0) |
 | `v1.7.0` | [`fb0fe82353`](https://github.com/earendil-works/pi/commit/fb0fe823539f6d04850f6e34748c01f01f212e1f) | 2026-11-27 | source.tar.gz + 4 npm .tgz | [`release-v1.7.0`](https://github.com/basionwang-bot/mosen-pi-harness/releases/tag/release-v1.7.0) |
 | `v1.6.1` | [`ef4a1cfcca`](https://github.com/earendil-works/pi/commit/ef4a1cfcca62b77ad3558337ff3e1c7f6beeadfe) | 2026-11-25 | source.tar.gz + 4 npm .tgz | [`release-v1.6.1`](https://github.com/basionwang-bot/mosen-pi-harness/releases/tag/release-v1.6.1) |
 <!-- VERSIONS_END -->
