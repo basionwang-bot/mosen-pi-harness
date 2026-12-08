@@ -17,7 +17,9 @@ Automated generational archive and Git mirror of [`earendil-works/pi`](https://g
 ## Archived Generations
 
 <!-- VERSIONS_START -->
-_No versions archived yet. Run the `Sync & Archive Pi Releases` workflow to populate._
+| Generation | Commit | Commit Date | Archived Assets | Release |
+| :--- | :--- | :--- | :--- | :--- |
+| `v1.6.1` | [`ef4a1cfcca`](https://github.com/earendil-works/pi/commit/ef4a1cfcca62b77ad3558337ff3e1c7f6beeadfe) | 2026-11-25 | source.tar.gz + 4 npm .tgz | [`release-v1.6.1`](https://github.com/basionwang-bot/mosen-pi-harness/releases/tag/release-v1.6.1) |
 <!-- VERSIONS_END -->
 
 ## Automated Daily Archival
