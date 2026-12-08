@@ -10,10 +10,12 @@ on:
         description: "Specific upstream tag to archive (e.g. v1.8.0). Leave empty for latest."
         required: false
         default: ""
+        type: string
       latest_count:
         description: "Number of latest stable tags to ensure are archived (ignored if tag is set)"
         required: false
         default: "2"
+        type: string
 
 permissions:
   contents: write
