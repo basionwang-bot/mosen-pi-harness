@@ -1,0 +1,63 @@
+name: Sync & Archive Pi Releases
+
+on:
+  schedule:
+    # Daily at 04:00 UTC (12:00 CST)
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Specific upstream tag to archive (e.g. v1.8.0). Leave empty for latest."
+        required: false
+        default: ""
+      latest_count:
+        description: "Number of latest stable tags to ensure are archived (ignored if tag is set)"
+        required: false
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-pi-releases
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout archive branch
+        uses: actions/checkout@v4
+        with:
+          ref: archive
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Configure git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Archive new Pi releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "${{ inputs.tag }}" ]; then
+            node scripts/archive-pi.mjs --tag "${{ inputs.tag }}"
+          else
+            node scripts/archive-pi.mjs --latest "${{ inputs.latest_count || '2' }}"
+          fi
+
+      - name: Mirror raw Git history & tags (optional when SYNC_PAT secret is set)
+        env:
+          SYNC_PAT: ${{ secrets.SYNC_PAT }}
+        run: |
+          if [ -z "$SYNC_PAT" ]; then
+            echo "SYNC_PAT not set; skipping raw Git branch/tag push (Release source tarball & npm packages are already archived above)."
+            exit 0
+          fi
+          ORIGIN_URL="https://x-access-token:${SYNC_PAT}@github.com/${{ github.repository }}.git" bash scripts/sync-git-mirror.sh

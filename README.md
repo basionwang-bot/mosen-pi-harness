@@ -1,0 +1,46 @@
+# Mosen Pi Harness Archive
+
+Automated generational archive and Git mirror of [`earendil-works/pi`](https://github.com/earendil-works/pi) (**MIT License**) used as the underlying agent loop and unified LLM protocol layer for Mosen.
+
+为 Mosen 核心依赖的 **Pi Agent Harness**（`earendil-works/pi`，MIT 协议）建立的每代源码与离线包自动归档仓库，用于防止上游不兼容变更、保留历代完整源码，并支持按特定版本拉出分支做单模型微调。
+
+## Branch & Release Layout
+
+| Ref | Purpose |
+| :--- | :--- |
+| `archive` *(default)* | Automated archival scripts, GitHub Actions workflow, and per-version manifests (`versions/*.json`). |
+| `upstream-main` | Verbatim Git mirror of `earendil-works/pi` `main` branch (full commit history). |
+| `v*` tags | Verbatim Git tags from upstream (e.g. `v1.8.0`). Ready to branch for per-model tuning: `git checkout v1.8.0 -b mosen/v1.8.0`. |
+| `mosen/*` | Reserved namespace for Mosen per-model fine-tuning / custom branches (never overwritten by sync). |
+| GitHub Releases (`release-v*`) | Immutable snapshot per generation containing the full source tarball (`pi-source-<tag>.tar.gz`), compiled npm `.tgz` packages (`pi-agent-core`, `pi-ai`, `pi-telemetry`, `pi-schema`), `MANIFEST.json`, and `SHA256SUMS.txt`. |
+
+## Archived Generations
+
+<!-- VERSIONS_START -->
+_No versions archived yet. Run the `Sync & Archive Pi Releases` workflow to populate._
+<!-- VERSIONS_END -->
+
+## Automated Daily Archival
+
+The workflow [`.github/workflows/sync-pi.yml`](.github/workflows/sync-pi.yml) runs automatically every day at `04:00 UTC` (`12:00 CST`) and can also be triggered manually via **Actions → Sync & Archive Pi Releases → Run workflow**:
+
+- Checks upstream `earendil-works/pi` for any new stable `vX.Y.Z` tags.
+- Archives the full source tree (`git archive`) and all 4 published npm tarballs (`@earendil-works/pi-agent-core`, `@earendil-works/pi-ai`, `@earendil-works/pi-telemetry`, `@earendil-works/pi-schema`) with SHA-256 checksums into an immutable GitHub Release.
+- Optionally mirrors raw Git history (`upstream-main` + raw `v*` tags) if a repository secret `SYNC_PAT` (with `repo` + `workflow` scopes) is configured, or locally via `bash scripts/sync-git-mirror.sh`.
+
+## Offline Recovery / Local Fine-Tuning
+
+```bash
+# 1. Start a custom fine-tuning branch from any archived generation
+git clone https://github.com/basionwang-bot/mosen-pi-harness.git
+cd mosen-pi-harness
+git checkout v1.8.0 -b mosen/v1.8.0-tuning
+
+# 2. Or download a self-contained Release snapshot (source + npm .tgz tarballs)
+gh release download release-v1.8.0 -R basionwang-bot/mosen-pi-harness -D ./pi-v1.8.0
+sha256sum -c ./pi-v1.8.0/SHA256SUMS.txt
+```
+
+## Multi-Harness Archive
+
+For broader open-source coding agent harnesses (OpenAI Codex, Google Gemini CLI, OpenCode, Kimi Code, Qwen Code, Pi), see [`basionwang-bot/ai-harness-archive`](https://github.com/basionwang-bot/ai-harness-archive).
