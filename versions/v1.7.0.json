@@ -1,0 +1,56 @@
+{
+  "harness": "pi",
+  "upstreamRepo": "earendil-works/pi",
+  "upstreamUrl": "https://github.com/earendil-works/pi",
+  "upstreamReleaseUrl": "https://github.com/earendil-works/pi/releases/tag/v1.7.0",
+  "license": "MIT",
+  "tag": "v1.7.0",
+  "version": "1.7.0",
+  "releaseTag": "release-v1.7.0",
+  "commitSha": "fb0fe823539f6d04850f6e34748c01f01f212e1f",
+  "commitDate": "2026-11-27T17:34:59+01:00",
+  "archivedAt": "2026-12-08T08:30:08.742Z",
+  "sourceArchive": {
+    "filename": "pi-source-v1.7.0.tar.gz",
+    "size": 18234500,
+    "sha256": "22a0f70988ab20273893c3251f326d362887be07034cb3547865c0ebb295bcc7"
+  },
+  "npmPackages": [
+    {
+      "name": "@earendil-works/pi-agent-core",
+      "version": "1.7.0",
+      "archived": true,
+      "filename": "earendil-works-pi-agent-core-1.7.0.tgz",
+      "size": 63442,
+      "sha256": "60a49caed275e32f899e14a2555caf15944f01e8505a7bf889e14fa8550b2638",
+      "npmIntegrity": "sha512-pLs/wTAcrUnKDILPHjnd7RiDZSotAhJ965LwVc8x37TeWF+k+vKPMmAW6Z1T8XMQuICbIYusjkT7K0lmjgQwrg=="
+    },
+    {
+      "name": "@earendil-works/pi-ai",
+      "version": "1.7.0",
+      "archived": true,
+      "filename": "earendil-works-pi-ai-1.7.0.tgz",
+      "size": 929576,
+      "sha256": "d0dd546e7c7c1dfdab6582be8a177ed1184cc857b6a876d3ef576a1cc8088a12",
+      "npmIntegrity": "sha512-iKryMlUYniwWbU7YU0uS7W0+cGd9c6oJ6PzRLOn8j4+1njG4c+BQq1cNawctx/npDqGeOx8ME7Gkgl6K6arPuw=="
+    },
+    {
+      "name": "@earendil-works/pi-telemetry",
+      "version": "1.7.0",
+      "archived": true,
+      "filename": "earendil-works-pi-telemetry-1.7.0.tgz",
+      "size": 51971,
+      "sha256": "43e8a99697b3b0e3f8acc78e173d026b554dae1fac3316adba0721c914b48fcf",
+      "npmIntegrity": "sha512-QZkngqktohuFZ2TZuJSXDuUntld4sCMW1tkUPaD4moMEX/z1lwcjycXnd9ChO9HNxm/Jfo+UTiC+N2hkAF9b0w=="
+    },
+    {
+      "name": "@earendil-works/pi-schema",
+      "version": "1.7.0",
+      "archived": true,
+      "filename": "earendil-works-pi-schema-1.7.0.tgz",
+      "size": 145254,
+      "sha256": "37a41ff7758ce75da128176954d0c1b4db3892a5d476ec1649dcbdb51dfd313c",
+      "npmIntegrity": "sha512-skji4McLg9jum3NFWzFa/4QRGEZhMGnSi3QL8b9VljJkc/QopH2/BFuGKI+VcEwYzKGwsd0I8RzvXGnZGfGltQ=="
+    }
+  ]
+}
