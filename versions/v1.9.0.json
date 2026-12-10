@@ -1,0 +1,56 @@
+{
+  "harness": "pi",
+  "upstreamRepo": "earendil-works/pi",
+  "upstreamUrl": "https://github.com/earendil-works/pi",
+  "upstreamReleaseUrl": "https://github.com/earendil-works/pi/releases/tag/v1.9.0",
+  "license": "MIT",
+  "tag": "v1.9.0",
+  "version": "1.9.0",
+  "releaseTag": "release-v1.9.0",
+  "commitSha": "1a6ac0bd5f435e21e35f1f9314ac24765664820d",
+  "commitDate": "2026-12-09T21:45:44+01:00",
+  "archivedAt": "2026-12-10T19:24:35.057Z",
+  "sourceArchive": {
+    "filename": "pi-source-v1.9.0.tar.gz",
+    "size": 21572274,
+    "sha256": "5c6f918b13f0af52d5765e8e8b6a4357e8e11a139ba7eb189e6328862284133d"
+  },
+  "npmPackages": [
+    {
+      "name": "@earendil-works/pi-agent-core",
+      "version": "1.9.0",
+      "archived": true,
+      "filename": "earendil-works-pi-agent-core-1.9.0.tgz",
+      "size": 63442,
+      "sha256": "ed81cf333bdc46d242e8c5d0618d61ab7510d617195147cd3b4051d7401ae6e6",
+      "npmIntegrity": "sha512-VvnINyMEW+vYD94VeoCHbSPd4EEzyG78jV+GQMY/A5vnlJuDP6DnGDa0tekswXJ6c4lQSMOuohq7vqSaXewd/w=="
+    },
+    {
+      "name": "@earendil-works/pi-ai",
+      "version": "1.9.0",
+      "archived": true,
+      "filename": "earendil-works-pi-ai-1.9.0.tgz",
+      "size": 973554,
+      "sha256": "dc9c4beb852d9b97cc99a53c9950d6f7d353e30cb2bc55de8690180af66b0b5c",
+      "npmIntegrity": "sha512-9KCbKoXv6a79bButLXfH0qShNkpVo1H4HSJYt2vd1jTvi8UZUb9TpCozy9kydn+JbAKW2e6QJ5LCF0veyPzdqQ=="
+    },
+    {
+      "name": "@earendil-works/pi-telemetry",
+      "version": "1.9.0",
+      "archived": true,
+      "filename": "earendil-works-pi-telemetry-1.9.0.tgz",
+      "size": 51970,
+      "sha256": "507b9468e4dfd01fa4b128276aef43e4477087c8d760b60b95f036d0a72bc0e3",
+      "npmIntegrity": "sha512-MJgw21PLcXRl2Gu1zLSgIY8zJIBum78+K548+qY5TIXuFDjrIk9IyMiLksbpGrA0sit94RFPASUClf8QSHRhwA=="
+    },
+    {
+      "name": "@earendil-works/pi-schema",
+      "version": "1.9.0",
+      "archived": true,
+      "filename": "earendil-works-pi-schema-1.9.0.tgz",
+      "size": 145263,
+      "sha256": "b4bf3c9c098f9f14f21645d4e2fad190c632e08c5217fa704a576f1c2e1a416c",
+      "npmIntegrity": "sha512-KKYboNWHuV0X47B5vSI+/L5Z00xvw+Qv/GEMX+LwzDhPyZSA2uViW5Up8w9iNn6qysmcPkvsSF9owNOWMNpojw=="
+    }
+  ]
+}
