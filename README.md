@@ -19,6 +19,7 @@ Automated generational archive and Git mirror of [`earendil-works/pi`](https://g
 <!-- VERSIONS_START -->
 | Generation | Commit | Commit Date | Archived Assets | Release |
 | :--- | :--- | :--- | :--- | :--- |
+| `v1.12.0` | [`145f6b3a1f`](https://github.com/earendil-works/pi/commit/145f6b3a1f9239e82e587ad60a17290227ae1b55) | 2026-12-25 | source.tar.gz + 4 npm .tgz | [`release-v1.12.0`](https://github.com/basionwang-bot/mosen-pi-harness/releases/tag/release-v1.12.0) |
 | `v1.11.0` | [`968e93846b`](https://github.com/earendil-works/pi/commit/968e93846beaa5c881d32ed95dd8b7be072e323f) | 2026-12-21 | source.tar.gz + 4 npm .tgz | [`release-v1.11.0`](https://github.com/basionwang-bot/mosen-pi-harness/releases/tag/release-v1.11.0) |
 | `v1.10.0` | [`23b38e60d3`](https://github.com/earendil-works/pi/commit/23b38e60d3506a7fefc2b31db65e680f4d7a8350) | 2026-12-11 | source.tar.gz + 4 npm .tgz | [`release-v1.10.0`](https://github.com/basionwang-bot/mosen-pi-harness/releases/tag/release-v1.10.0) |
 | `v1.9.1` | [`85d8aa1104`](https://github.com/earendil-works/pi/commit/85d8aa1104042064da11f68c1f77cbd931dbb769) | 2026-12-10 | source.tar.gz + 4 npm .tgz | [`release-v1.9.1`](https://github.com/basionwang-bot/mosen-pi-harness/releases/tag/release-v1.9.1) |

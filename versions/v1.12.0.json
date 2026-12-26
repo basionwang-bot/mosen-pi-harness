@@ -1,0 +1,56 @@
+{
+  "harness": "pi",
+  "upstreamRepo": "earendil-works/pi",
+  "upstreamUrl": "https://github.com/earendil-works/pi",
+  "upstreamReleaseUrl": "https://github.com/earendil-works/pi/releases/tag/v1.12.0",
+  "license": "MIT",
+  "tag": "v1.12.0",
+  "version": "1.12.0",
+  "releaseTag": "release-v1.12.0",
+  "commitSha": "145f6b3a1f9239e82e587ad60a17290227ae1b55",
+  "commitDate": "2026-12-25T19:26:38+01:00",
+  "archivedAt": "2026-12-26T10:52:33.116Z",
+  "sourceArchive": {
+    "filename": "pi-source-v1.12.0.tar.gz",
+    "size": 26141398,
+    "sha256": "99011e12a4d5be7f3e0d193974fa0628322d9b042fd7e1165f6a0d6ceed4aa35"
+  },
+  "npmPackages": [
+    {
+      "name": "@earendil-works/pi-agent-core",
+      "version": "1.12.0",
+      "archived": true,
+      "filename": "earendil-works-pi-agent-core-1.12.0.tgz",
+      "size": 64125,
+      "sha256": "a97d3544dd1d1880bb2c6a0e6e0947100df7d63bbc51bf0dfc839eb8c47bb857",
+      "npmIntegrity": "sha512-lOE6giImdk6Wi4WIPCSqBVJMtSuUhl7ws+eJRfskunHcZQ0bbWCXqRYEdMj0e01iJNZ+4O/pSUa3MLXSdug9ow=="
+    },
+    {
+      "name": "@earendil-works/pi-ai",
+      "version": "1.12.0",
+      "archived": true,
+      "filename": "earendil-works-pi-ai-1.12.0.tgz",
+      "size": 999578,
+      "sha256": "dea811d675a96b72d70f757edd5ce9fdd57c314b7faa202ac570d26453289c03",
+      "npmIntegrity": "sha512-JaQvaX24cTrreTFmMI9MvU2ISXCHlUe+S5NYRLhdjXkwpUEwUF8JWhNig3bqcZmQqWVj5Mvx+hMqkeWL28zSMw=="
+    },
+    {
+      "name": "@earendil-works/pi-telemetry",
+      "version": "1.12.0",
+      "archived": true,
+      "filename": "earendil-works-pi-telemetry-1.12.0.tgz",
+      "size": 51952,
+      "sha256": "233b38d5b37d6051982c2dae516dad8b42d629e62d768324e1dbee1d5fa91e45",
+      "npmIntegrity": "sha512-URzs3Soo/BSWxmqT4A+TsrLGwnI7IzD6PQaNinovlsdeHbtrWq904gLtaEQkhqG1z0QSpBTa0lPUfuFhFjPEFw=="
+    },
+    {
+      "name": "@earendil-works/pi-schema",
+      "version": "1.12.0",
+      "archived": true,
+      "filename": "earendil-works-pi-schema-1.12.0.tgz",
+      "size": 145226,
+      "sha256": "8767b272795577c01b074b0d417812e40f48c2ae288ac7a11e56a8243be9a767",
+      "npmIntegrity": "sha512-S2EtyTUr3yatxbGNEOebOCQz7hY9UaRK7xps6Zmn00J2RYrkjejaqGWOxQRTMYOBWvn4HU0DGuT2JlPrS9IN6g=="
+    }
+  ]
+}
